@@ -1,0 +1,23 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local backups & environment secrets
+backup/
+.env
+*.env
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
